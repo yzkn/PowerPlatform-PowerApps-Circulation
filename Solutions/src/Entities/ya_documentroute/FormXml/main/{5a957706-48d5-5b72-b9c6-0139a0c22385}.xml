@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{5a957706-48d5-5b72-b9c6-0139a0c22385}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{0d5253cf-d228-58fd-8eb9-d20860d96946}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{387554e1-6288-5af3-a7ed-e9d22a51d29d}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{421e4321-8134-57f4-965b-8c377824ffdd}"><labels><label description="UserPrincipalName" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{df172111-fe84-56c1-be08-fe8fe067a4dc}"><labels><label description="Document" languagecode="1041" /></labels><control id="ya_document" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_document" /></cell></row>
+<row><cell id="{b3b72f15-00aa-5b7b-8544-32088618ba57}"><labels><label description="User" languagecode="1041" /></labels><control id="ya_user" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_user" /></cell></row>
+<row><cell id="{6d2d8d72-9caa-59ea-b114-4dd369935baf}"><labels><label description="Order" languagecode="1041" /></labels><control id="ya_order" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_order" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
